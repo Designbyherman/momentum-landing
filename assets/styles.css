@@ -1,3 +1,9 @@
+/* Typography Base */
+* {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+
 /* =========================
    SITE HEADER / NAV
 ========================= */
