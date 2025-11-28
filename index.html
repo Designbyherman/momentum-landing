@@ -1,70 +1,379 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Momentum Curated — Hand-picked AI Freebies</title>
-  <meta name="description" content="A clean Notion gallery of high-signal AI templates, prompt packs, tools, and playbooks." />
-  <link rel="stylesheet" href="./assets/styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Momentum Curated</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3Z8L1WY9W5"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3Z8L1WY9W5');
+  </script>
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ucrthhfm77");
+</script>
 </head>
+
 <body>
-  <div class="container">
-    <nav class="nav">
-      <strong>Momentum Curated</strong>
-      <a class="badge" href="https://forms.gle/REPLACE_GOOGLE_FORM" target="_blank" rel="noopener">Feedback</a>
-    </nav>
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <!-- Logo / wordmark -->
+      <a href="#top" class="nav-logo">
+        Momentum Curated
+      </a>
 
-    <header class="hero">
-      <div class="h-card">
-        <h1>Curated AI freebies that actually save you time</h1>
-        <p class="lede">
-          Explore a Notion library of high-signal resources: <em>Marketing Templates, AI Tools & Prompt Packs,
-          Productivity & Systems, Growth & Sales Playbooks, Learning & Upskilling.</em>
+      <!-- Nav links -->
+      <nav class="nav-links">
+        <!-- Scroll to category preview section -->
+        <a href="#category-preview" class="nav-link">Categories</a>
+
+        <!-- Creator-facing link -->
+        <a
+          href="https://bit.ly/4pEMlxM"
+          class="nav-link nav-link-accent"
+          target="_blank"
+          rel="noopener"
+          onclick="gtag('event', 'submit_resource_click');"
+        >
+          Submit a resource
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-badge">EARLY ACCESS</div>
+
+      <h1 class="hero-title">
+        Curated AI freebies that actually save you time
+      </h1>
+
+      <p class="hero-subtitle">
+        A Notion library of hand-picked resources for builders and operators:
+        marketing templates, AI tools and prompt packs, productivity systems,
+        growth and sales playbooks, and learning guides. No junk, no endless
+        scrolling, just the good stuff.
+      </p>
+
+      <div class="hero-actions">
+        <a
+          href="https://bit.ly/49J7Mcc"
+          class="hero-btn hero-btn-primary"
+          target="_blank"
+          rel="noopener"
+          onclick="gtag('event', 'open_library_click');"
+        >
+          Open the library
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / MICRO-PROOF -->
+  <section class="trust">
+    <div class="trust-inner">
+      <p class="trust-label">
+        Why this library is different
+      </p>
+
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div class="trust-icon">✨</div>
+          <h3 class="trust-title">Curated, not scraped</h3>
+          <p class="trust-text">
+            Every resource is reviewed by hand so you’re not wading through low-signal AI noise.
+          </p>
+        </div>
+
+        <div class="trust-card">
+          <div class="trust-icon">🔓</div>
+          <h3 class="trust-title">Always free, no gatekeeping</h3>
+          <p class="trust-text">
+            No paywalls, email walls, or surprise upsells, just useful templates, tools, and playbooks.
+          </p>
+        </div>
+
+        <div class="trust-card">
+          <div class="trust-icon">📊</div>
+          <h3 class="trust-title">Shaped by real submissions</h3>
+          <p class="trust-text">
+            Creators and founders share the tools they actually use. Your submissions help guide what gets added next.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="hiw">
+    <div class="hiw-inner">
+      <h2 class="hiw-title">How it works</h2>
+      <p class="hiw-sub">
+        A simple way to explore high-signal AI freebies and help shape what gets curated next.
+      </p>
+
+      <!-- Step 1 -->
+      <div class="hiw-row">
+        <div class="hiw-text">
+          <p class="hiw-step-label">Step 1</p>
+          <h3 class="hiw-heading">Explore the curated library</h3>
+          <p class="hiw-body">
+            Browse a hand-picked Notion gallery of AI templates, tools, prompt packs, and systems.
+            Every resource is selected to reduce noise, not add to it.
+          </p>
+        </div>
+        <div class="hiw-image hiw-image-1">
+          <img src="assets/images/Step1.png"
+               alt="Preview of the Momentum Curated Notion library table view" />
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="hiw-row">
+        <div class="hiw-text">
+          <p class="hiw-step-label">Step 2</p>
+          <h3 class="hiw-heading">Open what looks useful</h3>
+          <p class="hiw-body">
+            Each item links straight to the creator’s original resource. Short links help us
+            understand what people actually click, so future drops stay relevant.
+          </p>
+        </div>
+        <div class="hiw-image hiw-image-2">
+          <img src="assets/images/Step2.png"
+               alt="Detailed view of a single resource with tags and description" />
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="hiw-row">
+        <div class="hiw-text">
+          <p class="hiw-step-label">Step 3 (optional)</p>
+          <h3 class="hiw-heading">Submit your own freebie</h3>
+          <p class="hiw-body">
+            Found or created something great? Share it. Your submissions and feedback shape
+            what we curate next and keep the library genuinely useful.
+          </p>
+        </div>
+        <div class="hiw-image hiw-image-3">
+          <img src="assets/images/Step3.png"
+               alt="Simple form to submit a new resource to the library" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories" id="category-preview">
+    <div class="categories-inner">
+      <h2 class="categories-title">What you’ll find inside</h2>
+      <p class="categories-sub">
+        A high-signal mix of templates, tools, and systems for builders and operators.
+      </p>
+
+      <div class="categories-grid">
+        <div class="category-item">
+          <div class="category-icon">📣</div>
+          <div class="category-text">
+            <h3 class="category-heading">Marketing &amp; Launch Kits</h3>
+            <p class="category-body">
+              Campaign planners, launch templates, and reusable assets for getting things live.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-item">
+          <div class="category-icon">🤖</div>
+          <div class="category-text">
+            <h3 class="category-heading">AI Tools &amp; Prompt Packs</h3>
+            <p class="category-body">
+              Workflow recipes, prompt packs, and agent stacks for ChatGPT and other AI tools.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-item">
+          <div class="category-icon">🗂</div>
+          <div class="category-text">
+            <h3 class="category-heading">Productivity &amp; Systems</h3>
+            <p class="category-body">
+              Notion setups, operating systems, and checklists to run your week with less friction.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-item">
+          <div class="category-icon">📈</div>
+          <div class="category-text">
+            <h3 class="category-heading">Growth &amp; Sales</h3>
+            <p class="category-body">
+              ICP research helpers, outbound flows, and sales psychology playbooks.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-item">
+          <div class="category-icon">🎓</div>
+          <div class="category-text">
+            <h3 class="category-heading">Learning &amp; Upskilling</h3>
+            <p class="category-body">
+              Study prompts, swipe files, and resources for building skills and making career moves.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-item">
+          <div class="category-icon">✍️</div>
+          <div class="category-text">
+            <h3 class="category-heading">Career & Personal Brandinge</h3>
+            <p class="category-body">
+              Tools and templates for positioning, portfolio building, job hunts, and personal brand growth.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMAIL SECTION -->
+  <section class="email-section">
+    <div class="email-inner">
+      <h2 class="email-title">Never miss a new drop</h2>
+      <p class="email-sub">
+        Get new high-signal AI freebies as they’re added to the library.
+        No spam, no paywalls, just tools, templates, and systems for builders and operators.
+      </p>
+
+      <a
+        href="https://docs.google.com/forms/d/e/1FAIpQLSeJ3CHjSwerNcbvtUgRpB9RjrUf00JJlAP04mXQcr8Sx-WqoQ/viewform?usp=dialog"
+        class="hero-btn hero-btn-primary"
+        target="_blank"
+        rel="noopener"
+        onclick="gtag('event', 'email_signup_click');"
+      >
+        Get new drops
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="faq-inner">
+      <!-- Left intro -->
+      <div class="faq-intro">
+        <h2 class="faq-title">FAQ</h2>
+        <p class="faq-lede">
+          A few quick answers before you dive in. If you’re unsure about anything,
+          you can always leave a note in the feedback form.
         </p>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://REPLACE_NOTION_URL" target="_blank" rel="noopener">
-            Browse the Notion Library →
-          </a>
-          <a class="btn btn-secondary" href="https://forms.gle/REPLACE_GOOGLE_FORM" target="_blank" rel="noopener">
-            Get updates / give feedback
-          </a>
+      </div>
+
+      <!-- Right: questions -->
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary class="faq-question">
+            Is everything really free?
+          </summary>
+          <div class="faq-answer">
+            Yes — every resource in the library is free to access. No paywalls, no
+            sign-ups, no upsells. Just a curated list of high-signal tools and templates.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            Do I have to give my email to use the library?
+          </summary>
+          <div class="faq-answer">
+            Nope. The library is fully open. Email is only for optional updates when
+            new resources drop.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            Who is this library for?
+          </summary>
+          <div class="faq-answer">
+            Creators, founders, operators, and anyone who wants high-quality tools
+            without wasting time filtering through junk.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            Can I submit my own resource?
+          </summary>
+          <div class="faq-answer">
+            Yes! If you’ve created or discovered something useful, you can submit it
+            through the short form. We review each resource to keep the library high-signal.
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-question">
+            How often do you update the library?
+          </summary>
+          <div class="faq-answer">
+            New resources are added regularly as we find and review them. During MVP
+            testing, updates should happen roughly weekly.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer site-footer">
+    <div class="footer-inner">
+      <div class="footer-columns">
+        <div class="footer-column">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#category-preview">Categories</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
         </div>
-        <div class="kpis">
-          <div class="kpi"><div class="label">Goal: Unique visitors</div><div class="value">100+</div></div>
-          <div class="kpi"><div class="label">Goal: Avg clicks per visitor</div><div class="value">1.3×</div></div>
-          <div class="kpi"><div class="label">Goal: Opt-ins or repeats</div><div class="value">10%</div></div>
+
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Contribute</h4>
+          <ul>
+            <li>
+              <a
+                href="https://bit.ly/4pEMlxM"
+                class="nav-link nav-link-accent"
+                target="_blank"
+                rel="noopener"
+                onclick="gtag('event', 'submit_resource_click');"
+              >
+                Submit Resource
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div class="h-card">
-        <h2 style="margin-top:0;font-size:20px;">How it works</h2>
-        <ol>
-          <li>We collect & vet high-signal freebies from creators.</li>
-          <li>We tag & organize them in a Notion gallery for you.</li>
-          <li>You click via our short links (for transparent stats).</li>
-        </ol>
-        <p class="notice">We don’t gate the library. Feedback helps us curate better.</p>
-      </div>
-    </header>
-
-    <section class="section">
-      <h2 style="margin:0 0 10px;">What you’ll find inside</h2>
-      <div class="cards">
-        <div class="card"><h3>Marketing Templates</h3><p>Launch kits, calendars, campaign briefs.</p></div>
-        <div class="card"><h3>AI Tools & Prompt Packs</h3><p>Agent prompts, workflow recipes, mentor stacks.</p></div>
-        <div class="card"><h3>Productivity & Systems</h3><p>Notion setups, ops checklists, focus frameworks.</p></div>
-        <div class="card"><h3>Growth & Sales Playbooks</h3><p>Outbound flows, ICP research, sales psychology.</p></div>
-        <div class="card"><h3>Learning & Upskilling</h3><p>Micro-courses, swipe files, study prompts.</p></div>
-        <div class="card"><h3>Suggest a resource</h3><p><a href="https://forms.gle/REPLACE_GOOGLE_FORM" target="_blank" rel="noopener">Submit a find →</a></p></div>
-      </div>
-    </section>
-
-    <footer class="footer">
-      © <span id="y"></span> Momentum Curated — curated by Herman. |
-      <a href="https://forms.gle/REPLACE_GOOGLE_FORM" target="_blank" rel="noopener">Feedback</a> |
-      <a href="https://REPLACE_NOTION_URL" target="_blank" rel="noopener">Open Notion</a>
-    </footer>
-  </div>
-  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+      <div class="footer-copy">© 2025 Momentum Curated</div>
+    </div>
+  </footer>
 </body>
 </html>
